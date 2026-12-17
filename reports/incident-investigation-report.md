@@ -129,7 +129,7 @@ The scheduled task command recorded the following configuration:
 
 The task configuration indicates that the sync client was configured for scheduled execution. This is persistence-related behavior and is relevant to the investigation.
 
-![Screenshot 05 — Executable activity and scheduled task creation](https://github.com/user-attachments/assets/941c8478-3c90-43d2-b74f-3d44dc35fc10)
+<img width="1855" height="507" alt="05" src="https://github.com/user-attachments/assets/941c8478-3c90-43d2-b74f-3d44dc35fc10" />
 
 To summarize matching process activity, an aggregation search was also used:
 
