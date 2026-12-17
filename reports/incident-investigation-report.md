@@ -1,10 +1,11 @@
 # The Finance Trail
-## A Multi-Source Incident Response Investigation
 
-**Investigation type:** Simulated SOC / Digital Forensics and Incident Response (DFIR)  
-**SIEM platform:** Splunk Enterprise  
-**Organization:** Vantara Financial Group 
-**Scenario source:** TryHackMe simulated investigation exercise  
+## A Multi-Source Splunk Investigation
+
+**Investigation Type:** Simulated SOC / Digital Forensics and Incident Response (DFIR)  
+**SIEM Platform:** Splunk Enterprise  
+**Organization:** Vantara Financial Group  
+**Scenario Source:** TryHackMe simulated investigation exercise  
 **Analyst:** Martha Waithaka
 
 ---
