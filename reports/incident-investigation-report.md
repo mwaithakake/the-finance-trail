@@ -53,7 +53,7 @@ Postfix telemetry recorded an email associated with the following details:
 
 The queue record showed one recipient queued. The available evidence does not independently establish successful delivery or identify the recipient.
 
-![Screenshot 02 — Postfix sender and queue information](https://github.com/user-attachments/assets/06c25fe8-3b32-4281-8d83-c02dbe0941b6)
+<img width="1834" height="763" alt="02" src="https://github.com/user-attachments/assets/06c25fe8-3b32-4281-8d83-c02dbe0941b6" />
 
 The Postfix cleanup event provided the Message-ID associated with the email.
 
