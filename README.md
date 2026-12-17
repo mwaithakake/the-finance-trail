@@ -1,13 +1,8 @@
-# The Finance Trail
-### A Multi-Source Incident Response Investigation
+# The Finance Trail — Multi-Source Splunk Investigation
 
-## Project Overview
+A simulated SOC investigation using Splunk Enterprise to correlate email, web, Windows endpoint and network telemetry, reconstruct suspected compromise activity, and document evidence-based findings.
 
-The Finance Trail is a simulated Security Operations Center (SOC) investigation involving suspected compromise at **Vantara Financial Group**, a fictional financial services organization.
-
-The investigation focuses on suspicious activity involving a finance employee's workstation following a legal-review-themed email. Using Splunk, I correlated endpoint, email, web, and network telemetry to reconstruct the activity, establish a timeline, and assess the scope of the incident.
-
-The project demonstrates an evidence-driven approach to incident investigation, with emphasis on correlating multiple log sources, analyzing process execution, identifying suspicious behavior, and documenting findings.
+The investigation examines suspicious activity affecting a fictional financial organisation, Vantara Financial Group. It demonstrates a multi-source approach to security monitoring and incident investigation, including event correlation, timeline reconstruction, confidence-rated findings, MITRE ATT&CK mapping and incident response recommendations.
 
 ## Investigation Objectives
 
