@@ -57,7 +57,7 @@ The queue record showed one recipient queued. The available evidence does not in
 
 The Postfix cleanup event provided the Message-ID associated with the email.
 
-![Screenshot 11 — Postfix cleanup event and Message-ID](https://github.com/user-attachments/assets/b5b954d2-7d4e-46a2-86ff-3894481ff67e)
+<img width="1853" height="324" alt="11" src="https://github.com/user-attachments/assets/b5b954d2-7d4e-46a2-86ff-3894481ff67e" />
 
 Nginx telemetry subsequently recorded an HTTP GET request for:
 
@@ -74,7 +74,7 @@ The request was made to `lawson-rowe-review.com` from client IP `10.81.70.254`. 
 | Requested resource | `/downloads/Disclosure_Schedule_Update.zip` |
 | HTTP status | 200 |
 
-![Screenshot 01 — Nginx request for Disclosure_Schedule_Update.zip](https://github.com/user-attachments/assets/81adc2e8-c01a-42a2-8249-5523e578bd24)
+<img width="1835" height="762" alt="01" src="https://github.com/user-attachments/assets/81adc2e8-c01a-42a2-8249-5523e578bd24" />
 
 The matching domain in the email and web activity establishes a connection between the two observed events. However, the available logs do not establish the email's contents or conclusively prove that it caused the download.
 
