@@ -19,12 +19,13 @@ The investigation examines suspicious activity affecting a fictional financial o
 **Primary tool:** Splunk Enterprise
 
 **Data sources:**
-- Sysmon — process creation, file activity, and registry events.
-- Windows Security Logs — process and network-related events.
-- Postfix — email activity.
-- Nginx — web access logs.
-- Suricata — network traffic and SMB activity.
-- Windows Filtering Platform — allowed network connections.
+
+- **Sysmon** — Process creation, file activity, and registry events.
+- **Windows Security Logs** — Authentication, process-related, and other security events.
+- **Postfix** — Email activity and message delivery.
+- **Nginx** — Web access activity.
+- **Suricata** — Network traffic analysis and SMB-related activity.
+- **Windows Filtering Platform (WFP)** — Permitted network connection events.
 
 ## Key Investigation Areas
 
@@ -37,8 +38,8 @@ The investigation examines suspicious activity affecting a fictional financial o
 
 ## Project Deliverables
 
-- **[Full Investigation Report](reports/incident-investigation-report.md)** — Detailed investigation methodology, timeline, evidence analysis, findings, and recommendations.
-- **[Evidence](evidence/)** — Supporting Splunk screenshots and investigation evidence.
+- [**Full Investigation Report**](https://github.com/mwaithakake/the-finance-trail/blob/main/reports/incident-investigation-report.md) — Documents the investigation methodology, reconstructed timeline, evidence analysis, confidence-rated findings, limitations, and incident response recommendations.
+- [**Supporting Evidence**](https://github.com/mwaithakake/the-finance-trail/tree/main/evidence) — Investigation screenshots and supporting evidence used throughout the report.
 
 ## Skills Demonstrated
 
